@@ -11,6 +11,6 @@ on:
 
 jobs:
   test:
-    uses: eklundjon/ha-workflows/.github/workflows/test.yml@v1.1.0
+    uses: eklundjon/ha-workflows/.github/workflows/test.yml@v1.1.1
     with:
       coverage: 80
