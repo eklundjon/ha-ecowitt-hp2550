@@ -5,10 +5,11 @@ from __future__ import annotations
 from unittest.mock import AsyncMock, patch
 
 from homeassistant.core import HomeAssistant
-from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.ecowitt_hp2550 import protocol as p
 from custom_components.ecowitt_hp2550.const import DEFAULT_LEVEL, DOMAIN
+
+from .ha_compat import MockConfigEntry
 
 MAC = "aa:bb:cc:dd:ee:ff"
 V2 = "BP 1 BL 50 BS 0 #4"
