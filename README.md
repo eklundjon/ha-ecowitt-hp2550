@@ -206,7 +206,7 @@ the raw mailbox slots and the parsed status, with the MAC and host redacted.
 ## Development
 
     uv venv --python 3.14 .venv-test
-    uv pip install --python .venv-test/bin/python -r requirements_test.txt
+    uv pip install --python .venv-test/bin/python -r requirements_ha_latest.txt -r requirements_test.txt
     .venv-test/bin/python -m pytest
 
 The tests never talk to a console. CI also runs them against the declared
